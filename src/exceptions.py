@@ -1,0 +1,8 @@
+class ShortenerBaseError(Exception):
+    pass
+
+class NoLongUrlFoundError(ShortenerBaseError):
+    pass
+
+class CodeAlreadyExistsError(ShortenerBaseError):
+    pass
